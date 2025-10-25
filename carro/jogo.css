@@ -1,0 +1,35 @@
+body {
+    font-family: Arial, Helvetica, sans-serif;
+    background-color: rgb(161, 161, 161);
+    margin: 0;
+    padding: 0;
+}
+
+header {
+    background-color: mediumpurple;
+    color: white;
+    text-align: center;
+    padding: 3px
+}
+
+.galeria {
+    display: flex;
+    flex-wrap: wrap;
+    justify-content: center;
+    gap: 50px;
+    padding: 20px;
+}
+
+.jogo {
+    background-color: white;
+    width: 400;
+    height: 400;
+    border-radius: 10px;
+    box-shadow: 0.2 black (0, 0, 0 0.2);
+    transition: transforme 0, 3s;
+
+}
+
+.jogo:hover {
+    transform: scale(1.05)
+}
